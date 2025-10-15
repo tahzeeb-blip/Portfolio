@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Webpage</title>
+
+    <style>
+      body {
+        font-family: "Times New Roman", Times, serif;
+        font-size: medium;
+        line-height: 1.6;
+        margin: 0;
+        padding: 20px;
+        background-color: #f7ebe2;
+        color: #f7ebe2;
+      }
+
+      header,
+      nav,
+      main,
+      footer {
+        margin: 20px;
+        padding: 20px;
+        border-radius: 10px;
+        background-color: #98582b;
+        font-size: medium;
+      }
+
+      header {
+        text-align: center;
+        background-color: #98582b;
+        color: white;
+      }
+
+      header h1 {
+        margin-bottom: 10px;
+        font-weight: 700;
+      }
+      header p {
+        font-weight: 500;
+        font-size: large;
+      }
+      nav {
+        background-color: #d89e76;
+        color: white;
+        text-align: center;
+        font-size: medium;
+        font-weight: 400;
+      }
+
+      nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        font-size: large;
+      }
+
+      nav li {
+        font-size: large;
+        color: white;
+      }
+
+      nav li {
+        display: inline-block;
+        margin: 0 15px;
+        font-size: large;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: large;
+      }
+
+      nav a:hover {
+        text-decoration: underline;
+      }
+
+      main {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 20px;
+      }
+
+      article,
+      aside {
+        background-color: #d89e76;
+        padding: 15px;
+        border-radius: 10px;
+        font-size: 1em;
+      }
+
+      article h2 {
+        color: white;
+      }
+      article p {
+        color: white;
+        font-size: large;
+      }
+
+      aside {
+        background-color: #d89e76;
+        font-size: large;
+      }
+
+      img {
+        display: block;
+        margin: 10px auto;
+        border-radius: 8px;
+        border: 2px solid #ddd;
+      }
+      footer {
+        text-align: center;
+        font-size: 1em;
+        background-color: #d89e76;
+        color: white;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Portfolio</h1>
+      <p>Hello! I’m Tahzeeb Fatima, a webflow developer and UI/UX designer.</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#hobbies">My Hobbies</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <a href="https://www.w3schools.com" target="_blank">Learn HTML</a>
+        </li>
+      </ul>
+    </nav>
+
+    <main>
+      <article id="about">
+        <h2>About Me</h2>
+        <p>
+          Hey, I’m Tahzeeb Fatima a Webflow designer and developer dedicated to
+          creating modern, responsive, and high-performing websites. I
+          specialize in translating ideas into visually appealing and
+          user-focused designs that enhance brand identity and deliver seamless
+          digital experiences. My goal is to combine creativity with
+          functionality to help businesses establish a strong online presence.
+        </p>
+        <img src="PortfolioPic.jpg" alt="Portrait Photo" width="200" />
+      </article>
+
+      <aside>
+        <h3>Quick Info</h3>
+        <ul>
+          <li>Location: Pakistan</li>
+          <li>Favorite Language: Html</li>
+          <li>Learning: HTML, CSS</li>
+        </ul>
+      </aside>
+
+      <article id="hobbies">
+        <h2>My Hobbies</h2>
+        <ul>
+          <li>Painting</li>
+          <li>Designing webpages</li>
+          <li>Photography</li>
+        </ul>
+      </article>
+
+      <article id="contact">
+        <h2>Contact Me</h2>
+        <p>
+          Email:
+          <a href="tahzeebfatimaa28@gmail.com">tahzeebfatimaa28@gmail.com </a>
+        </p>
+      </article>
+    </main>
+
+    <footer>
+      <p>
+        Linkedin <br />
+        Instagram<br />
+        GitHub
+      </p>
+    </footer>
+  </body>
+</html>
